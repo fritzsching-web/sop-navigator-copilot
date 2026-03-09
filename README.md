@@ -8,6 +8,22 @@ This repo includes all supporting documentation, system instructions, guardrails
 
 ---
 
+## 🔗 Quick Links
+
+- 📄 **Case Study (PDF):**  
+  /case-study/sop_navigator_case_study.pdf
+
+- 🧠 **System Instructions (Agent Prompt):**  
+  /system-instructions/sop-navigator-instructions.txt
+
+- 🗂️ **Knowledge Base Documents (SOPs, Job Aids, Troubleshooting):**  
+  /docs/
+
+- 🖼️ **Architecture Diagram:**  
+  /diagrams/architecture.png
+
+---
+
 ## 🌟 Project Goals
 
 - Demonstrate how to build a clear, controlled Copilot that supports frontline operations.  
