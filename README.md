@@ -180,5 +180,5 @@ A license may be added later if you want to allow reuse of the sample content. F
 
 If you’d like to discuss AI, workflow design, process automation, or copilot solutions, feel free to reach out via:
 
-- LinkedIn: *(add your profile link once created)*  
-- GitHub: *(this repo)*  
+- LinkedIn: https://www.linkedin.com/in/michellefritzsching/  
+- GitHub: https://github.com/fritzsching-web/sop-navigator-copilot  
